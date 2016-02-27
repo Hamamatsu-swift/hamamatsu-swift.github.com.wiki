@@ -6,6 +6,7 @@
 * jacoyutorius
 * Murakami
 * tacumi_sugita
+* Takuya
 
 # やったこと
 
