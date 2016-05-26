@@ -4,7 +4,6 @@
 * ktachibana
 * pseudobeer
 * tacumi_sugita
-* tacumi_sugita
 * jacoyutorius
 * Murakami
 * Takuya
